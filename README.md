@@ -5,6 +5,8 @@ A standalone, responsive portfolio website for Aanchal Gupta.
 ## Site structure
 
 - `index.html` — complete portfolio website
+- `assets/` — portrait and link-preview images
+- `resumes/` — Big Tech and AI startup resumes (public copies, no phone number)
 - `netlify.toml` — Netlify publishing configuration
 - `.gitignore` — ignores local operating-system files
 
